@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slate User Guide</title>
+<meta name="description" content="How to use Slate on iPhone and Mac: accounts, transactions, budgets, sharing, importing, reconciling and backups.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Crect width='20' height='20' rx='5' fill='%230B1B33'/%3E%3Cpath d='M3 6h14M3 10h14M3 14h9' stroke='%23FFD95A' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&display=swap">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+html,body{margin:0}
+body{background:#F5F7FB;font-family:'Inter',system-ui,sans-serif;color:#0B1B33;line-height:1.65}
+.wrap{max-width:760px;margin:0 auto;padding:72px 24px 96px}
+h1,h2,h3{font-family:'Inter Tight','Inter',system-ui,sans-serif;letter-spacing:-0.03em;margin:0}
+h1{font-size:52px;line-height:1.02;font-weight:800}
+h2{font-size:30px;font-weight:700;margin-top:64px;padding-top:28px;border-top:1px solid #CBD5E6}
+h3{font-size:21px;font-weight:700;margin-top:32px}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#0A63E8;margin:0 0 16px}
+p,li,td,th{font-size:17px;color:#2A3A55}
+p{margin:12px 0 0}
+ul,ol{margin:12px 0 0;padding-left:22px}
+li{margin:6px 0}
+a{color:#0A63E8}
+.toc{background:#fff;border:1px solid #DCE5F3;border-radius:20px;padding:20px 28px;margin-top:32px}
+.toc ol{columns:2;margin:0}
+.tag{display:inline-block;font:600 12px 'Inter',sans-serif;letter-spacing:.04em;color:#0A63E8;background:#E4ECFA;border-radius:6px;padding:2px 8px;margin-left:8px;vertical-align:middle}
+table{width:100%;border-collapse:collapse;margin-top:16px}
+th,td{text-align:left;vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid #DCE5F3}
+th{color:#0B1B33}
+kbd{font:600 14px 'Inter',sans-serif;background:#fff;border:1px solid #CBD5E6;border-radius:6px;padding:1px 6px;white-space:nowrap}
+.top{font-size:15px;margin-top:20px}
+figure{margin:24px 0 0}
+figure img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid #DCE5F3;box-shadow:0 20px 50px -24px rgba(11,27,51,.45)}
+figcaption{font-size:14px;color:#5A6B85;margin-top:10px;text-align:center}
+.phones{display:flex;flex-wrap:wrap;gap:24px;justify-content:center;background:#E4ECFA;border-radius:24px;padding:28px 20px;margin-top:24px}
+.phones figure{margin:0;width:240px}
+.phones img{border-radius:28px}
+@media (max-width:600px){.wrap{padding:48px 20px 72px}h1{font-size:38px}h2{font-size:26px}.toc ol{columns:1}}
+</style>
+</head>
+<body>
+<main class="wrap">
+<p class="eyebrow"><a href="./" style="text-decoration:none">&larr; Slate</a></p>
+<h1>User Guide</h1>
+<p>How to use Slate on iPhone and Mac.</p>
+
+<nav class="toc" aria-label="Contents">
+<ol>
+<li><a href="#basics">The basics</a></li>
+<li><a href="#start">Getting started</a></li>
+<li><a href="#around">Finding your way</a></li>
+<li><a href="#accounts">Accounts</a></li>
+<li><a href="#transactions">Transactions</a></li>
+<li><a href="#status">Transaction status</a></li>
+<li><a href="#transfers">Transfers</a></li>
+<li><a href="#splits">Splits</a></li>
+<li><a href="#scheduled">Scheduled transactions</a></li>
+<li><a href="#categories">Categories and payees</a></li>
+<li><a href="#budget">Budgets</a></li>
+<li><a href="#search">Search and filters</a></li>
+<li><a href="#dashboard">Dashboard</a></li>
+<li><a href="#reports">Reports</a></li>
+<li><a href="#import">Importing</a></li>
+<li><a href="#reconcile">Reconciling</a></li>
+<li><a href="#cleanup">Clean Up</a></li>
+<li><a href="#folios">Folios</a></li>
+<li><a href="#sharing">Sharing</a></li>
+<li><a href="#backup">Backup and export</a></li>
+<li><a href="#sync">iCloud sync</a></li>
+<li><a href="#license">Trial and license</a></li>
+<li><a href="#help">Troubleshooting</a></li>
+</ol>
+</nav>
+
+<h2 id="basics">The basics</h2>
+<table>
+<tr><th>Folio</th><td>A complete set of books. It has its own accounts, categories, payees and transactions. Most people need one.</td></tr>
+<tr><th>Account</th><td>Where money is kept or owed: checking, savings, credit card, cash, loan, investment or other.</td></tr>
+<tr><th>Transaction</th><td>Money going out, coming in, or moving between your accounts.</td></tr>
+<tr><th>Payee</th><td>Who you paid, or who paid you.</td></tr>
+<tr><th>Category</th><td>What the money was for, such as Groceries. Categories are arranged in groups.</td></tr>
+</table>
+<p>Slate does not connect to your bank. You enter transactions yourself, or import them on Mac.</p>
+<p>The iPhone is for quick entry and looking things up. The Mac does everything else too: importing, reconciling, cleaning up and exporting.</p>
+
+<h2 id="start">Getting started</h2>
+<p>You need iOS 26 or macOS 26 or later. Sign in to your Apple Account and Slate syncs through your own iCloud.</p>
+<ol>
+<li>Open Slate. It checks iCloud for your existing data.</li>
+<li>New to Slate? Choose <strong>Set Up Slate</strong>.</li>
+<li>Name your folio, and pick a color and icon.</li>
+<li>Add your accounts and their current balances. For a credit card or loan, enter what you owe.</li>
+<li>Pick starter categories and payees. You can change them later.</li>
+</ol>
+<p>The Dashboard then shows a <strong>Finish setting up</strong> checklist. To take a tour of the app, choose <strong>Guided Tour</strong> (Mac: Help menu. iPhone: Manage).</p>
+<p>The setup screen appears only once. Afterwards, add accounts from the sidebar, and change categories and payees under <strong>Manage</strong>.</p>
+<p><strong>Moving from another app?</strong> You can bring your history in with a CSV file on Mac. See <a href="#import">Importing</a>.</p>
+<p>Already using Slate on another device? Just open it. Your folios download from iCloud.</p>
+
+<h2 id="around">Finding your way</h2>
+<h3>Mac</h3>
+<p>The sidebar on the left has:</p>
+<ul>
+<li><strong>Overview:</strong> Dashboard and Reports.</li>
+<li><strong>Accounts:</strong> each account and its balance.</li>
+<li><strong>Manage:</strong> Categories, Payees, Users and Database.</li>
+</ul>
+<p>The panel on the right is the <strong>Inspector</strong>. It shows details and tools for what you have selected. Show or hide it with <kbd>⇧⌘I</kbd>.</p>
+<p>Settings (<kbd>⌘,</kbd>) lets you choose which screen Slate opens to.</p>
+<h3>iPhone</h3>
+<p>Four tabs run along the bottom: <strong>Dashboard</strong>, <strong>Accounts</strong>, <strong>Reports</strong> and <strong>Manage</strong>. The round <strong>+</strong> button adds a transaction from any tab. The icon at the top left switches folios.</p>
+
+<figure><img src="images/guide/mac-dashboard.jpg" width="1600" height="1028" loading="lazy" alt="Mac: sidebar on the left, Dashboard on the right"><figcaption>Mac: sidebar on the left, Dashboard on the right</figcaption></figure>
+<div class="phones">
+<figure><img src="images/guide/phone-dashboard.jpg" width="600" height="1303" loading="lazy" alt="iPhone: the Dashboard and the four tabs"><figcaption>iPhone: the Dashboard and the four tabs</figcaption></figure>
+</div>
+<h2 id="accounts">Accounts</h2>
+<h3>Add an account</h3>
+<ul>
+<li><strong>Mac:</strong> choose <strong>Add Account…</strong> in the sidebar, or press <kbd>⇧⌘N</kbd>.</li>
+<li><strong>iPhone:</strong> open Accounts and tap <strong>+</strong> at the top.</li>
+</ul>
+<p>Each account begins with a <strong>Starting Balance</strong> entry. If your balance looks wrong from the start, correct that entry.</p>
+<p>On Mac, the <strong>Balance</strong> column shows the running balance. It is blank when you sort by anything but date, use a filter, or are reconciling.</p>
+<h3>Hide an account</h3>
+<p>Hide accounts you no longer use. Their history is kept.</p>
+<ul>
+<li><strong>Mac:</strong> select the account and turn on <strong>Hide from sidebar</strong> in the Inspector.</li>
+<li><strong>iPhone:</strong> swipe the account or touch and hold it, then choose <strong>Hide</strong>.</li>
+</ul>
+<p>To see them again, turn on <strong>Show Hidden Accounts</strong>.</p>
+
+<h2 id="transactions">Transactions</h2>
+<h3>Add on iPhone <span class="tag">iPhone</span></h3>
+<ol>
+<li>Tap <strong>+</strong>.</li>
+<li>Choose the type: expense, income or transfer.</li>
+<li>Type the amount. Digits fill from the right, so 4321 is 43.21.</li>
+<li>Choose the payee. Slate fills in the usual category and account. Check them.</li>
+<li>Change the date or add a memo if you need to.</li>
+<li>Tap <strong>Save</strong>.</li>
+</ol>
+<p>If you allow location access, Slate can suggest the payee you are near.</p>
+<div class="phones">
+<figure><img src="images/guide/phone-entry.jpg" width="446" height="946" loading="lazy" alt="Adding a transaction"><figcaption>Adding a transaction</figcaption></figure>
+</div>
+<h3>Add on Mac <span class="tag">Mac</span></h3>
+<p>Press <kbd>⌘T</kbd>, or click the blank row in an account. You can also right-click and choose <strong>Add Transaction</strong>. Type in each column, pressing <kbd>Tab</kbd> to move on, then press <kbd>Return</kbd> or click the ✓ button.</p>
+<p>Type dates the way your Mac shows them. You can leave out the year. <kbd>2026-12-31</kbd> also works. Or use the calendar button.</p>
+<p>In an amount column you can type sums, such as <kbd>12.50+3</kbd>, or use the calculator button.</p>
+<figure><img src="images/guide/mac-ledger.jpg" width="1600" height="1028" loading="lazy" alt="An account on Mac"><figcaption>An account on Mac</figcaption></figure>
+<h3>Edit</h3>
+<ul>
+<li><strong>Mac:</strong> double-click a cell, or select the row and press <kbd>Return</kbd>. <kbd>Esc</kbd> cancels.</li>
+<li><strong>iPhone:</strong> tap the transaction.</li>
+</ul>
+<h3>Delete</h3>
+<ul>
+<li><strong>Mac:</strong> select it and press <kbd>Delete</kbd>.</li>
+<li><strong>iPhone:</strong> swipe it, or touch and hold it.</li>
+</ul>
+<h3>Move to another account</h3>
+<p>Mac: right-click and choose <strong>Move to Account</strong>, or drag it onto an account in the sidebar. iPhone: touch and hold, then choose <strong>Move to Account</strong>. Only pending transactions can be moved, and transfers cannot.</p>
+<h3>Undo <span class="tag">Mac</span></h3>
+<p><kbd>⌘Z</kbd> undoes your last change. <kbd>⇧⌘Z</kbd> redoes it.</p>
+
+<h2 id="status">Transaction status</h2>
+<table>
+<tr><th>Unapproved</th><td>Needs your review. Entries made by a schedule start here. Shown in bold.</td></tr>
+<tr><th>Pending</th><td>Approved, but not yet seen on your bank statement.</td></tr>
+<tr><th>Cleared</th><td>It has appeared at your bank.</td></tr>
+<tr><th>Reconciled</th><td>Checked against a statement and locked in.</td></tr>
+</table>
+<ul>
+<li><strong>Mac:</strong> click the status icon to move it one step forward. Click a cleared one to make it pending again. Right-click for more choices.</li>
+<li><strong>iPhone:</strong> swipe the transaction from the left.</li>
+</ul>
+<p>Reconciled transactions cannot be set back. Slate asks first if you change the amount of one or delete it.</p>
+
+<h2 id="transfers">Transfers</h2>
+<p>A transfer moves money between two of your accounts, such as paying a credit card from checking. Enter it once and Slate records both sides. It does not count as income or spending.</p>
+<ul>
+<li><strong>Mac:</strong> in the <strong>Payee</strong> column, pick an account under <strong>Transfer Accounts</strong>. Or right-click and choose <strong>Add Transfer</strong>.</li>
+<li><strong>iPhone:</strong> tap <strong>+</strong> and choose <strong>Transfer</strong>.</li>
+</ul>
+<p>You need at least two accounts. Each side is cleared and reconciled separately, against its own statement.</p>
+
+<h2 id="splits">Splits</h2>
+<p>A split divides one transaction between categories. For example, one store visit that was part groceries and part household.</p>
+<ul>
+<li><strong>Mac:</strong> in the <strong>Category</strong> column, choose <strong>Split…</strong> at the top of the list, or type <kbd>split</kbd> and press <kbd>Tab</kbd>.</li>
+<li><strong>iPhone:</strong> swipe the <strong>Category</strong> row on the entry screen.</li>
+</ul>
+<p>The parts must add up to the total before you can save.</p>
+
+<div class="phones">
+<figure><img src="images/guide/phone-split.jpg" width="600" height="1303" loading="lazy" alt="One purchase split between two categories"><figcaption>One purchase split between two categories</figcaption></figure>
+</div>
+<h2 id="scheduled">Scheduled transactions</h2>
+<p>Use these for bills, paychecks and anything that repeats. A schedule belongs to an account.</p>
+<ul>
+<li><strong>Mac:</strong> select the account, open the Inspector, and click <strong>+</strong> under <strong>Upcoming Scheduled Transactions</strong>.</li>
+<li><strong>iPhone:</strong> open the account and tap the calendar button.</li>
+</ul>
+<p>Choose how often: once, daily, weekly, every two weeks, every 4 weeks, monthly or yearly.</p>
+<p>When one comes due, Slate adds it to the account as <strong>unapproved</strong> the next time you open the app. Check it, change the amount if needed, and approve it.</p>
+
+<h2 id="categories">Categories and payees</h2>
+<h3>Categories</h3>
+<p>Open <strong>Categories</strong> under Manage to add, rename, group or delete them. Each group is for either income or expenses.</p>
+<h3>Payees</h3>
+<p>Payees are created as you type them. Slate remembers the usual category for each one. Open <strong>Payees</strong> under Manage to edit them.</p>
+<p><strong>Renaming:</strong> if you type a new name over a payee, Slate asks whether to rename it everywhere or change only that transaction.</p>
+<p><strong>Merging</strong> <span class="tag">Mac</span>: if the same business is listed twice, merge the two on the Payees screen.</p>
+
+<h2 id="budget">Budgets</h2>
+<ol>
+<li>Edit a category and turn on <strong>Budgeted</strong>.</li>
+<li>Enter a monthly amount.</li>
+</ol>
+<p>Slate adds that amount to the category's budget each month. Refunds reduce what you have spent.</p>
+<p>See how you are doing in <strong>Reports → Budget</strong>. The rings show:</p>
+<table>
+<tr><th>Gray or plain</th><td>On track, or no budget.</td></tr>
+<tr><th>Orange</th><td>20% or less left.</td></tr>
+<tr><th>Red</th><td>Over budget.</td></tr>
+</table>
+<p>To see what is left after each entry, turn on <strong>Show Budget Remaining After Entry</strong> in Settings (Mac) or Preferences (iPhone).</p>
+
+<div class="phones">
+<figure><img src="images/guide/phone-budget.jpg" width="600" height="1303" loading="lazy" alt="Budget rings on iPhone"><figcaption>Budget rings on iPhone</figcaption></figure>
+</div>
+<figure><img src="images/guide/mac-budget.jpg" width="1600" height="1028" loading="lazy" alt="Budget report on Mac"><figcaption>Budget report on Mac</figcaption></figure>
+<h2 id="search">Search and filters</h2>
+<h3>iPhone <span class="tag">iPhone</span></h3>
+<p>Open an account and type in the search field. It looks at payees, categories, memos and amounts.</p>
+<h3>Mac <span class="tag">Mac</span></h3>
+<p>Click the <strong>Filter</strong> button, or press <kbd>⇧⌘F</kbd>. You can filter by text, status, type, payee, category, amount, date and memo.</p>
+<ul>
+<li>Several words: all must match.</li>
+<li><kbd>OR</kbd> in capitals: either may match. Example: <kbd>coffee OR lunch</kbd>.</li>
+<li>Quotes keep a phrase together.</li>
+<li>With two or more filters, choose <strong>Match All</strong> or <strong>Any</strong>.</li>
+<li><strong>Clear</strong> removes all filters.</li>
+</ul>
+
+<h2 id="dashboard">Dashboard</h2>
+<p>The Dashboard is made of widgets: Balance, Cash Flow, Budget, Recent Activity, Upcoming, To Review and Top Spending.</p>
+<p>Choose <strong>Edit</strong> to add, remove, move, resize or set up widgets. <strong>Restore Defaults</strong> puts the original set back. Click or tap a widget to see the detail behind it.</p>
+
+<h2 id="reports">Reports</h2>
+<table>
+<tr><th>Budget</th><td>Budgeted, spent and left for each category.</td></tr>
+<tr><th>Categories</th><td>Where your money went.</td></tr>
+<tr><th>Payees</th><td>Who you paid.</td></tr>
+<tr><th>Cash Flow</th><td>Money in and money out.</td></tr>
+</table>
+<p>Choose the dates and filters you want. Transfers are not counted.</p>
+<p>On Mac you can filter by more things, search, and export a report to a CSV file that opens in any spreadsheet.</p>
+
+<figure><img src="images/guide/mac-reports.jpg" width="1600" height="1028" loading="lazy" alt="Reports on Mac"><figcaption>Reports on Mac</figcaption></figure>
+<h2 id="import">Importing <span class="tag">Mac</span></h2>
+<p>A CSV file is a simple spreadsheet file. Most banks let you download one. Slate has two ways to use it.</p>
+<table>
+<tr><th>To bring in your history</th><td><strong>Folio → Import from CSV…</strong> Use this to move from another app, or to add old transactions.</td></tr>
+<tr><th>To match a bank statement</th><td><strong>Folio → Import Statement…</strong> Use this regularly. See <a href="#reconcile">Reconciling</a>.</td></tr>
+</table>
+<h3>Import from CSV</h3>
+<ol>
+<li>Choose your file.</li>
+<li>Match its columns to date, amount, payee and so on.</li>
+<li>Check where each account, category and payee will go.</li>
+<li>Review the rows and untick any you don't want.</li>
+<li>Import. Slate makes a backup first.</li>
+</ol>
+<p>If your file has no account column, all rows go into one account. To record transfers, you need a second account.</p>
+<p>Not sure what the file should look like? Use <strong>Download Sample…</strong> on the first step.</p>
+
+<figure><img src="images/guide/mac-import.jpg" width="1600" height="1028" loading="lazy" alt="Importing a CSV file on Mac"><figcaption>Importing a CSV file on Mac</figcaption></figure>
+<h2 id="reconcile">Reconciling <span class="tag">Mac</span></h2>
+<p>Reconciling checks that Slate agrees with your bank. Doing it each month catches mistakes and missing transactions.</p>
+<ol>
+<li>Select the account.</li>
+<li>In the Inspector, choose <strong>Reconcile This Account</strong>.</li>
+<li>Enter the balance from your statement. For a card or loan, enter what you owe.</li>
+<li>Mark the transactions on the statement as cleared.</li>
+<li>When the difference is zero, choose <strong>Finish</strong>.</li>
+</ol>
+<figure><img src="images/guide/mac-reconcile.jpg" width="1600" height="1028" loading="lazy" alt="Reconciling an account on Mac"><figcaption>Reconciling an account on Mac</figcaption></figure>
+<h3>Let the statement do the work</h3>
+<p>While reconciling, choose <strong>Import Statement CSV…</strong>. Slate matches the bank's lines to your transactions and lists:</p>
+<ul>
+<li><strong>Matched:</strong> will be marked cleared.</li>
+<li><strong>Missing from Slate:</strong> on the statement only. Ticked lines are added.</li>
+<li><strong>Manual Match:</strong> more than one could match. You pick.</li>
+<li><strong>Differing Amounts:</strong> looks like the same purchase, but the amounts don't agree.</li>
+<li><strong>Missing from Statement:</strong> in Slate only. These are left alone.</li>
+</ul>
+<p>Nothing changes until you apply it.</p>
+
+<h2 id="cleanup">Clean Up <span class="tag">Mac</span></h2>
+<p>Old pending entries can pile up: duplicates, estimates, or a charge entered in the wrong account. <strong>Clean Up Account</strong> in the Inspector finds them. Review the list. Nothing is deleted until you confirm.</p>
+
+<h2 id="folios">Folios</h2>
+<p>Use a second folio to keep separate books, such as a small business. Open Manage Folios from the folio name at the top of the sidebar (Mac) or the folio icon at the top left (iPhone).</p>
+<p>There you can add, switch, rename or delete folios, and choose each one's icon, color and currency. Changing currency changes how amounts look, not the numbers.</p>
+<p><strong>Deleting a folio also deletes its backups.</strong> Export a copy first if you might want it back.</p>
+
+<h2 id="sharing">Sharing</h2>
+<p>Share a folio with your family or partner. Everyone can add and edit, and changes sync between you. Other folios stay private.</p>
+<ol>
+<li>Open Manage Folios and select the folio.</li>
+<li>Mac: under <strong>Add Someone</strong>, enter their Apple Account email and click <strong>Add Share</strong>. iPhone: tap <strong>Add Share…</strong> and do the same.</li>
+<li>Send them the invite link. <strong>Slate does not send it for you.</strong> On Mac the link is copied for you to paste, and <strong>Copy Invite Link</strong> copies it again.</li>
+<li>They open the link on their iPhone or Mac.</li>
+</ol>
+<p>To stop sharing, choose <strong>Stop Sharing…</strong> (Mac) or <strong>Delete Link</strong> (iPhone). This removes everyone's access.</p>
+<p>Only the folio's owner can back up, restore, import, rename, delete or change sharing.</p>
+
+<div class="phones">
+<figure><img src="images/guide/phone-folios.jpg" width="600" height="1303" loading="lazy" alt="Your folios"><figcaption>Your folios</figcaption></figure>
+<figure><img src="images/guide/phone-sharing.jpg" width="600" height="1303" loading="lazy" alt="Sharing a folio"><figcaption>Sharing a folio</figcaption></figure>
+</div>
+<h2 id="backup">Backup and export</h2>
+<p>Slate backs up your folios to iCloud Drive automatically. You can find them in the <strong>Slate</strong> folder there.</p>
+<h3>Mac <span class="tag">Mac</span></h3>
+<p>Open <strong>Database</strong> under Manage.</p>
+<ul>
+<li><strong>Manage Backups…</strong> back up now, restore, or export a backup file.</li>
+<li><strong>Export CSV…</strong> save every transaction to a spreadsheet file.</li>
+</ul>
+<h3>iPhone <span class="tag">iPhone</span></h3>
+<p>Go to <strong>Manage → Database → Restore from Backup</strong> and tap a backup.</p>
+<p><strong>Restoring replaces what is in the folio now.</strong> Anything added after that backup is removed.</p>
+
+<h2 id="sync">iCloud sync</h2>
+<p>Changes sync automatically between your devices. Slate works offline and syncs when you are connected again. Your data is in your own iCloud. We cannot see it.</p>
+<p>If devices seem to disagree, run <strong>Sync Audit</strong> under Database. It compares the folio with iCloud and can send anything that is missing.</p>
+<p>See our <a href="privacy-policy.html">Privacy Policy</a>.</p>
+
+<h2 id="license">Trial and license</h2>
+<p>Slate is free for 14 days. After that, a one-time purchase unlocks it on iPhone and Mac. There is no subscription. If you first installed version 3.10 or earlier, your trial is 30 days.</p>
+<p>The trial starts on its own. <strong>Don't buy anything to start it.</strong></p>
+<p>Already bought it? Open the License screen and choose <strong>Restore Purchase</strong>.</p>
+<p>Refunds are handled by Apple at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+
+<h2 id="help">Troubleshooting</h2>
+<h3>I can't find Categories, Payees or the sidebar</h3>
+<ul>
+<li>If the View menu says <strong>Show Sidebar</strong>, the sidebar is hidden. Choose it.</li>
+<li>If <strong>Manage</strong> is there but empty, point at the heading and click the arrow to open it.</li>
+<li>Accounts, categories and payees are not in Settings. They are in the sidebar.</li>
+</ul>
+<h3>How do I change the currency?</h3>
+<p>Currency belongs to the folio, not Settings. Open <a href="#folios">Manage Folios</a>, choose the currency, and save. Only the folio's owner can do this.</p>
+<h3>Dates are in the wrong order</h3>
+<p>Slate follows your device's region. Check the region in System Settings (Mac) or Settings (iPhone), and update Slate to 3.11 or later.</p>
+<h3>I was charged during the trial</h3>
+<p>The trial is free and starts on its own. A charge means the license was bought. If you did not mean to buy it, ask Apple for a refund at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</p>
+<h3>Will reinstalling bring back the setup screen?</h3>
+<p>No. To start fresh, <a href="#folios">create a new folio</a>.</p>
+<h3>I can't make a transfer</h3>
+<p>You need at least two accounts. See <a href="#transfers">Transfers</a>.</p>
+<h3>My balance is wrong</h3>
+<ul>
+<li>Check the account's <strong>Starting Balance</strong> entry.</li>
+<li>Look for duplicates.</li>
+<li>Check for unapproved entries from a schedule.</li>
+<li>Clear any filters.</li>
+<li><a href="#reconcile">Reconcile</a> the account.</li>
+</ul>
+<h3>My data isn't on my other device</h3>
+<ul>
+<li>Sign in to the same Apple Account on both.</li>
+<li>Check that iCloud is on and you have free storage.</li>
+<li>Check your internet connection.</li>
+<li>Update Slate on both, then open it.</li>
+<li>Run <strong>Sync Audit</strong>.</li>
+</ul>
+<h3>The invite link doesn't work</h3>
+<p>The owner should check that the Apple Account email they added is the one you use for iCloud.</p>
+<h3>I want to start over</h3>
+<p>Create a new folio in Manage Folios. Setup starts again for it. Your old folio stays until you delete it.</p>
+<h3>Still stuck?</h3>
+<p><a href="mailto:support@slatemoney.app">Email support</a>. Say which device you use and what you were doing.</p>
+
+<p class="top"><a href="#">Back to top</a></p>
+</main>
+</body>
+</html>
